@@ -176,4 +176,4 @@ This project is proprietary and developed for business use.
 
 ---
 
-### 🌱 Powering a Greener Tomorrow with Solar Energy
+### 🌱 Powering a Greener Tomorrow with Solar Energy ✨
